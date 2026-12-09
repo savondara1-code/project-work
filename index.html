@@ -1,140 +1,187 @@
-<html>
-  <head>
-    <style>
-      body {
-        margin: 0;
-        background: lavenderblush;
-        font-family: Verdana, sans-serif;
-        min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-      }
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Портфоліо</title>
 
+  <style>
+    body {
+      margin: 0;
+      background: lavenderblush;
+      font-family: Verdana, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header {
+      background: thistle;
+      height: 110px;
+      width: 100%;
+      text-align: center;
+      font-family: Georgia, serif;
+      font-size: 38px;
+      font-weight: bold;
+      font-style: italic;
+      color: purple;
+      line-height: 110px;
+    }
+
+    .main {
+      min-height: 500px;
+      padding: 20px;
+      flex: 1;
+    }
+
+    .blocks {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: nowrap;
+    }
+
+    .block {
+      background: deeppink;
+      height: 65px;
+      width: 30%;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      font-style: italic;
+      color: white;
+      line-height: 65px;
+      border-radius: 15px;
+    }
+
+    .quote {
+      background: thistle;
+      color: purple;
+      text-align: center;
+      font-family: Georgia, serif;
+      font-size: 20px;
+      font-style: italic;
+      padding: 20px;
+      margin-top: 25px;
+      margin-bottom: 30px;
+    }
+
+    .profile {
+      display: flex;
+      gap: 25px;
+      justify-content: center;
+      align-items: flex-start;
+      margin-top: 35px;
+    }
+
+    .photo {
+      width: 40%;
+      max-width: 450px;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .info {
+      width: 50%;
+      color: purple;
+      font-size: 17px;
+    }
+
+    .info li {
+      margin-bottom: 22px;
+    }
+
+    .footer {
+      background: plum;
+      min-height: 65px;
+      width: 100%;
+      text-align: center;
+      font-family: Georgia, serif;
+      font-size: 18px;
+      font-style: italic;
+      color: purple;
+      line-height: 65px;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 600px) {
       .header {
-        background: thistle;
-        height: 110px;
-        width: 100%;
-        text-align: center;
-        font-family: Georgia, serif;
-        font-size: 38px;
-        font-weight: bold;
-        font-style: italic;
-        color: purple;
-        line-height: 110px;
-      }
-
-      .main {
-        min-height: 500px;
-        padding: 20px;
-        flex: 1;
+        font-size: 30px;
       }
 
       .blocks {
-        display: flex;
-        gap: 20px;
-        justify-content: center;
-        flex-wrap: nowrap;
+        gap: 6px;
       }
 
       .block {
-        background: deeppink;
-        height: 65px;
-        width: 30%;
-        text-align: center;
-        font-size: 18px;
-        font-weight: bold;
-        font-style: italic;
-        color: white;
-        line-height: 65px;
-        border-radius: 15px;
+        font-size: 12px;
+        line-height: normal;
+        height: auto;
+        padding: 15px 3px;
       }
 
       .quote {
-        background: thistle;
-        color: purple;
-        text-align: center;
-        font-family: Georgia, serif;
-        font-size: 20px;
-        font-style: italic;
-        padding: 20px;
-        margin-top: 25px;
-        margin-bottom: 30px;
+        font-size: 16px;
       }
 
       .profile {
-        display: flex;
-        gap: 25px;
-        justify-content: center;
-        margin-top: 35px;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
       }
 
       .photo {
-        width: 40%;
-        height: 500px;
-        object-fit: cover;
+        width: 90%;
+        max-width: 350px;
+        height: auto;
       }
 
       .info {
-        width: 50%;
-        color: purple;
-        font-size: 17px;
-      }
-
-      .info li {
-        margin-bottom: 22px;
-      }
-
-      .footer {
-        background: plum;
-        height: 65px;
         width: 100%;
-        text-align: center;
-        font-family: Georgia, serif;
-        font-size: 18px;
-        font-style: italic;
-        color: purple;
-        line-height: 65px;
+        font-size: 16px;
       }
+    }
 
-    </style>
-  </head>
+  </style>
+</head>
 
-  <body>
+<body>
 
-    <div class="header">Портфоліо</div>
+  <div class="header">Портфоліо</div>
 
-    <div class="main">
-      <div class="blocks">
-        <div class="block">Головна</div>
-        <div class="block">Мої захоплення</div>
-        <div class="block">Плани на майбутнє</div>
-      </div>
+  <div class="main">
 
-      <div class="quote">
-        «У кожного є свої мрії та цілі»
-      </div>
-
-      <div class="profile">
-
-        <img class="photo" src="IMG_5167.jpeg" alt="Моє фото">
-
-        <div class="info">
-          <ol>
-            <li>Вітаю! Я Савон Дар’я Євгеніївна.</li>
-            <li>Я ліцеїстка другого курсу Ніжинського міського ліцею, навчаюся на лінгвістичному профілі.</li>
-            <li>Зараз активно готуюся до Національного мультипредметного тесту.</li>
-            <li>Дуже сильно люблю малювати.</li>
-            <li>Обожнюю проводити час на вулиці в компанії друзів.</li>
-            <li>Інколи із задоволенням граю у волейбол.</li>
-          </ol>
-        </div>
-
-      </div>
+    <div class="blocks">
+      <div class="block">Головна</div>
+      <div class="block">Мої захоплення</div>
+      <div class="block">Плани на майбутнє</div>
     </div>
 
-    <div class="footer">
-      2026@savondasha
+    <div class="quote">
+      «У кожного є свої мрії та цілі»
     </div>
 
-  </body>
+    <div class="profile">
+
+      <img class="photo" src="IMG_5167.jpeg" alt="Моє фото">
+
+      <div class="info">
+        <ol>
+          <li>Вітаю! Я Савон Дар’я Євгеніївна.</li>
+          <li>Я ліцеїстка другого курсу Ніжинського міського ліцею, навчаюся на лінгвістичному профілі.</li>
+          <li>Зараз активно готуюся до Національного мультипредметного тесту.</li>
+          <li>Дуже сильно люблю малювати.</li>
+          <li>Обожнюю проводити час на вулиці в компанії друзів.</li>
+          <li>Інколи із задоволенням граю у волейбол.</li>
+        </ol>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="footer">
+    2026@savondasha
+  </div>
+
+</body>
 </html>
